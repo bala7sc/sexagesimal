@@ -10,7 +10,8 @@ description = "Sexagesimal datatype that is compatible with arthemetic and compa
 readme = "README.md"
 
 [project.urls]
-Repository = "https://github.com/me/my-project"
+Repository = "https://github.com/bala7sc/sexagesimal/"
+Issues = "https://github.com/bala7sc/sexagesimal/issues"
 
 authors = [
   {name = "Bala Chandran", email = "sxg@bala.red"},
