@@ -8,14 +8,15 @@ version = "1.0.0"
 requires-python = ">= 3.8"
 description = "Sexagesimal datatype that is compatible with arthemetic and comparison."
 readme = "README.md"
-
-[project.urls]
-Repository = "https://github.com/bala7sc/sexagesimal/"
-Issues = "https://github.com/bala7sc/sexagesimal/issues"
-
 authors = [
   {name = "Bala Chandran", email = "sxg@bala.red"},
 ]
 maintainers = [
   {name = "Bala Chandran", email = "sxg@bala.red"},
 ]
+
+[project.urls]
+Repository = "https://github.com/bala7sc/sexagesimal/"
+Issues = "https://github.com/bala7sc/sexagesimal/issues"
+
+
